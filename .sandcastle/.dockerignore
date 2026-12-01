@@ -1,0 +1,10 @@
+# Build context is .sandcastle/ (see Sandcastle `docker build-image`).
+# Exclude non-image assets to shrink context uploads on rebuild.
+.env
+.env.*
+.env.example
+.gitignore
+logs/
+worktrees/
+prompt.md
+main.ts
